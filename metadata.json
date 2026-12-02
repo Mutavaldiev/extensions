@@ -1,0 +1,11 @@
+{
+  "uuid": "onyx-effects@mahmud.dev",
+  "name": "Onyx Effects",
+  "description": "Experimental window closing animations for GNOME Shell.",
+  "version": 1,
+  "shell-version": [
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.onyx-effects",
+  "url": "https://github.com/Mutavaldiev/gnome"
+}
